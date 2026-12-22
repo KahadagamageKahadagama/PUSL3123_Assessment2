@@ -1,0 +1,5 @@
+Model,Val acc mean,Val acc std,Macro F1 mean,Macro F1 std,Epochs run
+Baseline,0.5503,0.0012,0.4943,0.0101,"[11, 12, 12]"
+E1_Augmentation,0.6119,0.011,0.5669,0.0101,"[23, 22, 24]"
+E7_Aug_BN_Dropout,0.6281,0.009,0.554,0.0059,"[72, 69, 73]"
+E8_Aug_BN,0.6091,0.0048,0.5512,0.012,"[27, 24, 31]"
